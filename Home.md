@@ -1,5 +1,6 @@
-# 🧠 HLLSet-Swarm Wiki  
-*Programmable semantic swarms via HLLSet–PSO duality*
+# 🧠 HLLSet-Swarm Wiki
+
+>*Programmable semantic swarms via HLLSet–PSO duality*
 
 ---
 
@@ -66,6 +67,59 @@ prog.commit_to_github("user/cortex", token=os.getenv("GITHUB_TOKEN"))
 | **first 3-node kibbutz** | 🎯 0 %  |  |
 
 ---
+
+## 🌍 Universal Substrate Principle
+
+> *“If it’s finite, non-inflectional, and compositional, it can be a neuron.”*
+
+The **HLLSet-Swarm engine** is **substrate-agnostic**; it only requires:
+
+1. **Finite, closed inventory**  
+2. **Deterministic definition → bit pattern**  
+3. **Composable complex → stack of simples**  
+4. **No inflectional morphology** (no paradigms)
+
+Chinese is **the gold-standard** because it **maximises** these properties, but **any symbol system** that satisfies the four axioms can be **plugged in** by implementing **one interface**:
+
+```python
+class Substrate(ABC):
+    def hash_symbol(self, symbol: str) -> int: ...
+    def definition(self, symbol: str) -> list[str]: ...
+    def compose(self, parts: list[str]) -> str: ...
+```
+
+---
+
+### 🧪 Future substrates tracked in this wiki
+
+>(work in progress, links point to nowhere)
+
+| Page | Substrate | Status |
+|---|---|---|
+| [MayaGlyphs](MayaGlyphs) | Classic Maya | 🚧 POC |
+| [EmojiSwarm](EmojiSwarm) | Unicode emoji | 📋 design |
+| [MinecraftVoxels](MinecraftVoxels) | Minecraft blocks | 📋 design |
+| [AIEsperanto](AIEsperanto) | engineered morphemes | 📋 white-paper |
+
+---
+
+### 🔍 Why “non-inflectional” matters
+
+Inflectional languages (English, Latin, Russian) **fail axiom #1**:
+
+- **cat ≠ cats** (plural morpheme)  
+- **go ≠ went** (suppletion)  
+
+→ **inventory explodes** (∞ forms), **definitions multiply**, **hash collisions** appear.  
+**Non-inflectional** systems (Chinese, Maya, Emoji, Minecraft) **keep the set finite** and **composition deterministic** – the **precondition** for **Hopfield-style Hebbian memory**.
+
+---
+
+### 🎯 Call for substrates
+
+Want to farm **Maya glyphs** or **voxel scenes**?  
+Open an issue → we’ll add your substrate to the **kibbutz queue**.
+
 
 ## 🤝 How to contribute
 
